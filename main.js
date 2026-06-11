@@ -2,9 +2,9 @@ function doubleArray(arr) {
     return arr.map(num => num * 2);
 }
 
-console.log(doubleArray([1, 2, 3])); // [2, 4, 6]
-console.log(doubleArray([4, 1, 1, 1, 4])); // [8, 2, 2, 2, 8]
-console.log(doubleArray([2, 2, 2, 2, 2, 2])); // [4, 4, 4, 4, 4, 4]
+console.log(doubleArray([1, 2, 3]));
+console.log(doubleArray([4, 1, 1, 1, 4])); 
+console.log(doubleArray([2, 2, 2, 2, 2, 2])); 
 
 function removeEverySecond(arr) {
     return arr.filter((_, index) => index % 2 === 0);
@@ -27,8 +27,8 @@ console.log(invertArray([1, 2, 3, 4, 5]));
 
 console.log(invertArray([1, -2, 3, -4, 5]));
 
-console.log(invertArray([])); // []
-console.log(invertArray([0])); // [0]
+console.log(invertArray([])); 
+console.log(invertArray([0])); 
 
 function firstElements(arr, n) {
     return arr.slice(0, n);
